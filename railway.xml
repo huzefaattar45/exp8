@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+
+<?xml-stylesheet type="text/xsl" href="railway.xsl"?>
+<!DOCTYPE students SYSTEM "railway.dtd">
+
+<students>
+    <student>
+        <name>Huzefa Attar</name>
+        <roll>208</roll>
+        <branch>CS</branch>
+        <email>huzefa@gmail.com</email>
+        <source>kalyan</source>
+        <destination>byculla</destination>
+    </student>
+
+    <student>
+        <name>Sinan Bade</name>
+        <roll>209</roll>
+        <branch>CS</branch>
+        <email>sinan@gmail.com</email>
+        <source>Mumbai</source>
+        <destination>byculla</destination>
+    </student>
+</students>

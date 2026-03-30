@@ -1,0 +1,9 @@
+<!ELEMENT students (student+)>
+<!ELEMENT student (name, roll, branch, email, source, destination)>
+
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT roll (#PCDATA)>
+<!ELEMENT branch (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT source (#PCDATA)>
+<!ELEMENT destination (#PCDATA)>
